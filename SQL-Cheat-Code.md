@@ -1,0 +1,1 @@
+![sql-basics-cheat-sheet-2](https://github.com/GauravSingh02/SQL/assets/125949909/71638634-1a3c-4b57-86b3-c3049453373e)
